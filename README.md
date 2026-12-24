@@ -1,8 +1,22 @@
 # RTK Easy
 
-Centimetre-accurate RTK GNSS for robots, mowers and field work – from a simple base / rover
-pair to a dual-antenna rover that drives a planned route by itself. All devices are built around
-an ESP32 and set up from a web page in the browser.
+**RTK without the hard part.** Centimetre-accurate positioning for your robot, mower or field
+work – buy it, set it up, use it.
+
+RTK is usually a project of its own: choosing GNSS modules, configuring them byte by byte,
+soldering, setting up a base, an NTRIP caster, corrections, antennas… RTK Easy is made for
+people who simply want RTK to work, without becoming RTK or electronics experts first.
+
+- **Ready to use.** The devices come assembled and programmed – no soldering, no module
+  configuration, no firmware to build.
+- **Set up in the browser.** Each device opens its own web page: enter your Wi-Fi and the
+  correction source, and it runs. No apps to install, no command line.
+- **It just works together.** Base, rover, autopilot, route server and wheel controllers are made
+  to fit each other – plug them in and they talk.
+- **Easy means easy.** Not a kit of parts and a long manual: you put it on your robot and use it.
+
+Like to build things yourself? Some devices can also be made DIY: the firmware is flashed
+from the website in the browser, and the licence is bought later.
 
 Website: [rtk-easy.eu](https://rtk-easy.eu)
 
