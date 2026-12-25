@@ -24,7 +24,7 @@ Website: [rtk-easy.eu](https://rtk-easy.eu)
 
 | Product | What it is | Docs |
 |---|---|---|
-| **Base / Rover** | RTK base station and rover (SkyTraq PX1122 / PX1105). The base sends corrections over NTRIP or directly; the rover gets RTK FIX. | coming soon |
+| **Base / Rover** | RTK base station and rover (SkyTraq PX1122R L1/L2 or PX1105R L1/L5). The base sends corrections to an NTRIP caster over Wi-Fi; the rover takes them over Wi-Fi and gives out the RTK position. | [base-rover](base-rover/) |
 | **Dual-antenna rover** | Rover with two antennas: RTK position and true heading without a compass (PX1172 / 2 × PX1105). | coming soon |
 | **Autopilot** | Dual-antenna rover that drives a route by itself: line following, turning on the spot, blade, bumpers, battery guard. Phone app: drive, record a field, choose a plot. | coming soon |
 | **Route server** | ESP32 + OLED on the local network: keeps the plots and their mowing routes, the rovers fetch their route from it. | coming soon |
@@ -34,7 +34,7 @@ Website: [rtk-easy.eu](https://rtk-easy.eu)
 ## How it fits together
 
 ```
- Base ──corrections (NTRIP / direct)──▶ Rover / Autopilot ──L[..]R[..]──▶ Wheel controller ──▶ motors
+ Base ──corrections via NTRIP caster──▶ Rover / Autopilot ──L[..]R[..]──▶ Wheel controller ──▶ motors
                                               ▲
                      Route server ──routes────┘        Phone ──Wi-Fi──▶ Autopilot app
 ```
