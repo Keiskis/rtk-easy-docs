@@ -7,10 +7,22 @@ antennas, so it knows its position and its true heading from RTK alone. It needs
 does not have to drive first to find its direction. The app runs in the phone's browser: you drive,
 record a field, choose a plot and start the autopilot.
 
+**Real test on a public sports ground:** the rover mows plot P1 (24 waypoints), with the autopilot
+app and the route server page next to it. Speeded up 4×; click the picture for the video.
+
 <p align="center">
-  <img src="media/app_auto.png" width="32%" alt="Autopilot tab: driving a route, waypoint 14 of 24">
-  <img src="media/app_drive.png" width="32%" alt="Drive tab: joystick">
+  <a href="media/autopilot_demo.mp4"><img src="media/autopilot_demo_poster.jpg" width="100%" alt="Autopilot test: the rover, the autopilot app and the route server page (video, 4× speed)"></a>
+</p>
+
+<p align="center">
+  <img src="media/app_real_driving.png" width="32%" alt="Autopilot tab: driving, waypoint 9 of 24, turning on the spot">
+  <img src="media/app_real_wp23.png" width="32%" alt="Autopilot tab: waypoint 23 of 24">
   <img src="media/app_plot.png" width="32%" alt="Plot tab: plots from the route server">
+</p>
+
+<p align="center">
+  <img src="media/rover_side.jpg" width="56%" alt="Test rover: hoverboard BLDC wheels, two GNSS antennas, autopilot board and BLDC wheel controller">
+  <img src="media/rover_top.jpg" width="38%" alt="Test rover from above: front and rear GNSS antenna on the centre line">
 </p>
 
 ## Two versions
@@ -67,7 +79,9 @@ point and the area is closed. Record obstacles and no-mow zones the same way, th
 saved.
 
 <p align="center">
-  <img src="media/app_record.png" width="32%" alt="Record tab: recording the field edge while driving">
+  <img src="media/app_real_record.png" width="32%" alt="Record tab: recording the field edge while driving, 2 points">
+  <img src="media/app_real_sent.png" width="32%" alt="Field edge with 4 points sent to P1">
+  <img src="media/app_real_ready.png" width="32%" alt="Route received from the server: ready to start the autopilot">
 </p>
 
 ## Settings

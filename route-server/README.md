@@ -8,7 +8,7 @@ on the map, choose the mowing pattern, and the route is planned and saved. The
 see where the rover is and what is already mowed, from any phone or computer on the network.
 
 <p align="center">
-  <img src="media/page_desktop.png" width="100%" alt="Route server page: plot list and the planned route on the map">
+  <img src="media/page_desktop.png" width="100%" alt="Route server page in a browser (LT): plots, the planned route and the mowed area">
 </p>
 
 <p align="center">
@@ -34,8 +34,12 @@ The page works in four steps, the same as the public
    the mowed track on the map.
 
 <p align="center">
-  <img src="media/page_mission.png" width="100%" alt="Mowing pattern and rover progress: 14 of 24 waypoints, RTK FIX, blade on">
+  <img src="media/page_route_saved.png" width="32%" alt="Phone: the field sent by the rover, route planned and saved (24 waypoints)">
+  <img src="media/page_mowing.png" width="32%" alt="Phone: the rover is mowing the plot, the mowed area shown on the map">
 </p>
+
+The whole test – rover, autopilot app and this page side by side – is in the
+[autopilot video](../autopilot/).
 
 - **Several rovers** – one rover per plot can mow at the same time. Each plot keeps its own resume
   point and mowed track.
@@ -45,10 +49,6 @@ The page works in four steps, the same as the public
 - **Works offline** – the map library and fonts are inside the device, so the page also works on
   the server's own Wi-Fi; only the map background needs internet.
 - **Phone or computer** – the page fits both, in EN / LT / RU.
-
-<p align="center">
-  <img src="media/page_mobile.png" width="32%" alt="Route server page on a phone">
-</p>
 
 ## Settings
 
