@@ -27,9 +27,9 @@ the bottom.*
 
 ## What you get
 
-<img src="media/gnss_viewer.png" alt="Rover in the RTK Easy GNSS viewer: RTK FIX, position scatter">
+<a href="https://rtk-easy.eu/viewer/"><img src="media/gnss_viewer.png" alt="Rover in the RTK Easy GNSS viewer: RTK FIX, position scatter"></a>
 
-*The rover in the RTK Easy GNSS viewer: RTK FIX at 8 Hz, 26 satellites used; 180 s at one place
+*The rover in the [RTK Easy GNSS viewer](https://rtk-easy.eu/viewer/): RTK FIX at 8 Hz, 26 satellites used; 180 s at one place
 stay within CEP 0.9 cm (σ east 0.6 cm, σ north 1.5 cm). Map and coordinates blurred.*
 
 ## How it works
