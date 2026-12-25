@@ -26,8 +26,8 @@ Website: [rtk-easy.eu](https://rtk-easy.eu)
 |---|---|---|
 | **Base / Rover** | RTK base station and rover (SkyTraq PX1122R L1/L2 or PX1105R L1/L5). The base sends corrections to an NTRIP caster over Wi-Fi; the rover takes them over Wi-Fi and gives out the RTK position. | [base-rover](base-rover/) |
 | **Dual-antenna rover** | Rover with two antennas: RTK position and true heading without a compass (PX1172 / 2 × PX1105). | coming soon |
-| **Autopilot** | Dual-antenna rover that drives a route by itself: line following, turning on the spot, blade, bumpers, battery guard. Phone app: drive, record a field, choose a plot. | coming soon |
-| **Route server** | ESP32 + OLED on the local network: keeps the plots and their mowing routes, the rovers fetch their route from it. | coming soon |
+| **Autopilot** | Dual-antenna rover that drives a route by itself: line following, turning on the spot, blade, bumpers, battery guard. Phone app: drive, record a field, choose a plot. | [autopilot](autopilot/) |
+| **Route server** | ESP32 + OLED on the local network: keeps the plots and their mowing routes, the rovers fetch their route from it and report their progress. | [route-server](route-server/) |
 | **Wi-Fi robot controller** | Drive a robot from a phone over Wi-Fi, or let it mow by itself: bumpers, blade, battery. | [wifi-controller](wifi-controller/) |
 | **Wheel controllers** | BLDC (Hall) and brushed DC (back-EMF) wheel controllers with speed regulation, for skid-steer rovers. | [wheel-controllers](wheel-controllers/) |
 

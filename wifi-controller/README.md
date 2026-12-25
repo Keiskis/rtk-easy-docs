@@ -60,6 +60,12 @@ needed.
 An ESP32 DevKit and one of the [RTK Easy wheel controllers](../wheel-controllers/)
 (BLDC or brushed). An OLED display is optional.
 
+<p align="center">
+  <img src="media/wifi_board_top.jpg" width="32%" alt="Wi-Fi controller board: ESP32-WROOM, UART and GPIO headers">
+  <img src="media/wifi_board_antenna.jpg" width="32%" alt="Wi-Fi controller with external Wi-Fi antenna">
+  <img src="media/wifi_board_back.jpg" width="32%" alt="Back of the board with the OLED place">
+</p>
+
 | ESP32 | To |
 |---|---|
 | GPIO 17 (TX) / GPIO 16 (RX) | wheel controller RX / TX, common GND |
