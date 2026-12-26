@@ -47,6 +47,13 @@ at every start, so there is nothing to configure in the receivers.
   <img src="media/ap_px1105_back.jpg" width="24%" alt="2 × PX1105 autopilot, OLED side">
 </p>
 
+**2 × PX1105 version on a four-wheel rover:** the same kind of test, with the route server page
+next to the rover. Speeded up 3×; click the picture for the video.
+
+<p align="center">
+  <a href="media/autopilot_px1105_demo.mp4"><img src="media/autopilot_px1105_demo_poster.jpg" width="100%" alt="2 × PX1105 autopilot on a four-wheel rover with the route server page (video, 3× speed)"></a>
+</p>
+
 ## What it does
 
 - **Drives the route** from the [route server](../route-server/). It follows the lines smoothly,
